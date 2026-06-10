@@ -1,5 +1,5 @@
 {
-  "name": "weather-app",
+  "name": "webpack-template",
   "version": "1.0.0",
   "description": "practice using APIs",
   "main": "index.js",
@@ -8,15 +8,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/PattyTheRattyy/weather-app.git"
+    "url": "git+https://github.com/PattyTheRattyy/webpack-template.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/PattyTheRattyy/weather-app/issues"
+    "url": "https://github.com/PattyTheRattyy/webpack-template/issues"
   },
-  "homepage": "https://github.com/PattyTheRattyy/weather-app#readme",
+  "homepage": "https://github.com/PattyTheRattyy/webpack-template#readme",
   "devDependencies": {
     "css-loader": "^7.1.2",
     "html-loader": "^5.1.0",

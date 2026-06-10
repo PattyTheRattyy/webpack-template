@@ -1,3 +1,3 @@
-# restaurant-webpage
+# webpack-template
 
-practice using APIs
+default
